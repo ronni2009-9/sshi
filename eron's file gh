@@ -1,0 +1,9 @@
+git config -edit --global git restore -s b98et2g readddme.md
+› git remote add origin git@@github.com:EmirDaku/emiri.git
+› git remote -v
+origin git@github.com:EmirDaku/emiri.git (fetch)
+origin git@github.com-EmirDaku/emiri.git (push)
+git push --set-upstream origin main
+git pull origin main -rebase
+i ~/emiri, main ,
+ssh-keygen -t ed25519 -C "your _cnall@example.con"
